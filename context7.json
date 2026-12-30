@@ -1,0 +1,11 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Monits Coverage for PHP",
+  "description": "Check a release manifest against the Monits monitor inventory with a read-only PHP CLI and JSON output for CI.",
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "quickstart.fr.md",
+    "maintenance.md"
+  ]
+}

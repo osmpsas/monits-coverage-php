@@ -1,0 +1,7 @@
+parameters:
+    level: max
+    paths:
+        - src
+        - bin/monits-coverage
+        - examples/offline.php
+        - tests
